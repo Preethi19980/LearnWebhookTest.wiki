@@ -1,0 +1,2 @@
+Welcome to the LearnWebhookTest wiki!
+Provided lovebirds are well socialized, they make wonderful pets. They do require just about daily socialization though. Don't continue to ignore a lovebird and expect it to stay tame. ... It's a great bird for someone who REALLY wants a cuddly bird and is willing to provide daily interaction to his / her pet.
